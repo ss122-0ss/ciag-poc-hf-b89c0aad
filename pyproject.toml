@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ciag-poc-dummy"
+version = "0.0.1"
+description = "placeholder package so the workflow's pip install step resolves"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+torch = []
